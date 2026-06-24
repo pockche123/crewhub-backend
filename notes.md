@@ -51,3 +51,10 @@ DIRECT flow (fallback):
    ↓
 5. Worker notified → accepts/declines within 30 min
   
+
+
+
+
+- reputations for the workers from client pov. once the workers finish the job, the client can make comment and stars on the job. 
+- big orders project more than the job, milestones should be updated by the worker. 
+- crm - which order was paid - integratoin with your service
