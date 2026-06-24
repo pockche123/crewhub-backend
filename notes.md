@@ -51,3 +51,13 @@ DIRECT flow (fallback):
    ↓
 5. Worker notified → accepts/declines within 30 min
   
+
+
+
+
+- reputations for the workers from client pov. once the workers finish the job, the client can make comment and stars on the job.
+- when no show, reduce reputation for the guy. 
+- reputation depending on objective values - attendance, quality of the job. make objective criteria.
+- based on rate the recommendations  will go high or low. 
+- big orders project more than the job, milestones should be updated by the worker. 
+- crm - which order was paid - integratoin with your service
